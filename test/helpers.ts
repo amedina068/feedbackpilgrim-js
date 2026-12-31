@@ -10,9 +10,7 @@ export const TOKEN = "1|test-token";
 
 /** One mocked reply: a `Response`, or an error that `fetch` throws. */
 export type Reply =
-	| Response
-	| Error
-	| (() => Response | Error | Promise<Response>);
+	Response | Error | (() => Response | Error | Promise<Response>);
 
 /** A JSON response. */
 export function json(
