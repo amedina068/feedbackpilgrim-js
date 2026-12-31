@@ -10,8 +10,7 @@ export type WebhookBody = string | Uint8Array | ArrayBuffer;
  * object (Node.js `IncomingHttpHeaders`, Express).
  */
 export type WebhookHeaders =
-	| Headers
-	| Readonly<Record<string, string | readonly string[] | undefined>>;
+	Headers | Readonly<Record<string, string | readonly string[] | undefined>>;
 
 /** The names of the headers of a delivery, in lowercase. */
 export const WEBHOOK_HEADERS = {
@@ -56,9 +55,7 @@ export interface VerifyWebhookOptions {
 
 /** The event types of the app today. A new app version can add more. */
 export type WebhookEventType =
-	| "post.created"
-	| "post.status_changed"
-	| "post.completed";
+	"post.created" | "post.status_changed" | "post.completed";
 
 /** The post in a webhook payload. */
 export interface WebhookPost {
