@@ -8,7 +8,7 @@ The TypeScript client for a self-hosted Feedback Pilgrim instance. Feedback Pilg
 
 One package runs on Node.js, Bun, Deno, Cloudflare Workers and other edge runtimes. The package has no runtime dependencies. It uses the global `fetch` and Web Crypto. It sends no telemetry.
 
-> Status: the newest release is 0.1.0. The package is not on npm. Install it from GitHub.
+> Status: the newest release is 0.2.0. The package is not on npm. Install it from GitHub.
 
 ## Contents
 
